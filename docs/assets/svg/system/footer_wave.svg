@@ -1,0 +1,16 @@
+<svg width="1200" height="100" viewBox="0 0 1200 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Profile footer wave">
+  <defs>
+    <linearGradient id="footGrad" x1="0" y1="0" x2="1200" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="footEdge" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#22c55e"/>
+    </linearGradient>
+  </defs>
+  <path d="M0,34 Q150,8 300,32 T600,26 T900,34 T1200,18 L1200,100 L0,100 Z" fill="url(#footGrad)"/>
+  <path d="M0,34 Q150,8 300,32 T600,26 T900,34 T1200,18" fill="none" stroke="url(#footEdge)" stroke-width="2" opacity="0.75"/>
+</svg>

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0f172a,100:1e1b4b&height=240&section=header&text=Rohit%20Kalavala&fontSize=64&fontColor=f8fafc&desc=Full-Stack%20Developer%20%7C%20Data%20Science%20%26%20ML%20%7C%20WebRTC%20Systems&descSize=18&descColor=67e8f9&animation=twinkling" alt="Rohit Kalavala profile header" />
+  <img src="./docs/assets/svg/system/header_wave.svg" width="100%" alt="Rohit Kalavala profile header" />
 </p>
 
 <h3 align="center">
@@ -272,5 +272,5 @@ I’m open to collaborating on:
 </details>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0f172a,100:1e1b4b&height=100&section=footer" alt="Profile footer wave" />
+  <img src="./docs/assets/svg/system/footer_wave.svg" width="100%" alt="Profile footer wave" />
 </p>
