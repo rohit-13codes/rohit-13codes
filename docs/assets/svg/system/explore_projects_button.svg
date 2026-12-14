@@ -1,0 +1,9 @@
+<svg width="420" height="68" viewBox="0 0 420 68" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="btnStroke" x1="0" y1="0" x2="420" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee"/><stop offset="50%" stop-color="#8b5cf6"/><stop offset="100%" stop-color="#22c55e"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="416" height="64" rx="18" fill="#07111f" stroke="url(#btnStroke)" stroke-width="2"/>
+  <text x="210" y="40" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-weight="800" font-size="16" letter-spacing="2.2" fill="#f8fafc">EXPLORE PROJECTS &amp; ARCHITECTURE &#8594;</text>
+</svg>

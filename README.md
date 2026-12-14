@@ -1,71 +1,276 @@
-<div align="center">
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0f172a,100:1e1b4b&height=240&section=header&text=Rohit%20Kalavala&fontSize=64&fontColor=f8fafc&desc=Full-Stack%20Developer%20%7C%20Data%20Science%20%26%20ML%20%7C%20WebRTC%20Systems&descSize=18&descColor=67e8f9&animation=twinkling" alt="Rohit Kalavala profile header" />
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
-  <img alt="Rohit (rohit-13codes) Neofetch Profile" src="dark_mode.svg" width="100%" />
-</picture>
+<h3 align="center">
+  <samp>
+    &gt; Hey There!, I am
+    <b><a target="_blank" href="https://github.com/rohit-13codes">Rohit Kalavala (rohit-13codes)</a></b>
+  </samp>
+</h3>
 
 <br />
+
+<p align="center">
+  <samp>
+    「 Engineer building decentralized WebRTC P2P systems, full-stack TypeScript apps, and ML analytics platforms 」
+  </samp>
+</p>
+
+<p align="center">
+  <a href="https://github.com/rohit-13codes/PeerLink-">
+    <img src="https://img.shields.io/badge/Flagship-PeerLink-22d3ee?style=flat-square&logo=webrtc&logoColor=020617" alt="PeerLink repository" />
+  </a>
+  <a href="https://github.com/rohit-13codes/rohit-13codes">
+    <img src="https://img.shields.io/badge/profile%20repo-rohit--13codes-a78bfa?style=flat-square&logo=github" alt="Profile repository" />
+  </a>
+  <a href="./docs/pages/COLLAB.md">
+    <img src="https://img.shields.io/badge/open%20to-collaboration-22c55e?style=flat-square" alt="Open to collaboration" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="./docs/assets/svg/system/start_here_control_surface.svg" width="92%" alt="Start Here control surface linking to Projects, Domains, and Collaboration" />
+</p>
+
+<p align="center">
+  <a href="./docs/pages/PROJECTS.md"><b>Projects</b></a>
+  &nbsp;|&nbsp;
+  <a href="./docs/pages/DOMAINS.md"><b>Domains</b></a>
+  &nbsp;|&nbsp;
+  <a href="./docs/pages/COLLAB.md"><b>Collaboration</b></a>
+</p>
+
+<p align="center">
+  <img src="./docs/assets/svg/dividers/divider_cyber_pulse.svg" width="100%" alt="Animated neon divider" />
+</p>
+
+<p align="center">
+  <img src="./docs/assets/svg/pages/system_access_title.svg" width="100%" alt="System access section title" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/rohit-13codes/PeerLink-">
+    <img width="84%" src="./docs/assets/svg/system/portal_main.svg" alt="Rohit Main System portal" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/rohit-13codes/PeerLink-">
+    <img width="32%" src="./docs/assets/svg/system/peerlink_card.svg" alt="PeerLink Flagship P2P and ML" />
+  </a>
+  <a href="https://github.com/rohit-13codes/pharma-intelligence-platform">
+    <img width="32%" src="./docs/assets/svg/system/pharma_card.svg" alt="Pharma Intelligence Platform" />
+  </a>
+  <a href="./docs/pages/DOMAINS.md">
+    <img width="32%" src="./docs/assets/svg/system/domains_card.svg" alt="Core Engineering Domains" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="./docs/pages/PROJECTS.md">
+    <img width="38%" src="./docs/assets/svg/system/explore_projects_button.svg" alt="Explore Projects and Architecture" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="./docs/assets/svg/dividers/divider_cyber_pulse.svg" width="100%" alt="Animated neon divider" />
+</p>
+
+<p align="center">
+  <img src="./docs/assets/svg/pages/rohit_core.svg" width="100%" alt="Rohit System Core Panel" />
+</p>
+
+<p align="center">
+  <img src="./docs/assets/svg/dividers/divider_cyber_pulse.svg" width="100%" alt="Animated neon divider" />
+</p>
+
+# 🛠 Technologies, Projects, and Domains
+
+<table border="0" cellspacing="10" cellpadding="0">
+<tr>
+
+<!-- LEFT: TECHNOLOGIES -->
+<td width="420" valign="top" align="center">
+
+<h3>🛠 Technologies</h3>
 <br />
 
-[![GitHub](https://img.shields.io/badge/GitHub-rohit--13codes-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rohit-13codes)
-[![PeerLink](https://img.shields.io/badge/Flagship-PeerLink-3B82F6?style=for-the-badge&logo=webrtc&logoColor=white)](https://github.com/rohit-13codes/PeerLink-)
-[![Pharma Intelligence](https://img.shields.io/badge/Analytics-Pharma_Intelligence-10B981?style=for-the-badge&logo=python&logoColor=white)](https://github.com/rohit-13codes/pharma-intelligence-platform)
-[![Email](https://img.shields.io/badge/Email-kalavalarohit13%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kalavalarohit13@gmail.com)
+<table align="center" cellspacing="0" cellpadding="8">
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="32" alt="TypeScript"/></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="32" alt="Python"/></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="32" alt="JavaScript"/></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="32" alt="React"/></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="32" alt="Node.js"/></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" width="32" alt="Express"/></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="32" alt="FastAPI"/></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="32" alt="Tailwind CSS"/></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="32" alt="PostgreSQL"/></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prisma/prisma-original.svg" width="32" alt="Prisma"/></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" width="32" alt="scikit-learn"/></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="32" alt="Pandas"/></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" width="32" alt="NumPy"/></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original.svg" width="32" alt="Jupyter"/></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="32" alt="Docker"/></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/playwright/playwright-original.svg" width="32" alt="Playwright"/></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg" width="32" alt="Vite"/></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" width="32" alt="Nginx"/></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="32" alt="Git"/></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="32" alt="Linux"/></td>
+  </tr>
+</table>
 
-<!-- Optional: uncomment and add your social links anytime:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_HANDLE)
+</td>
+
+<!-- MIDDLE: PROJECTS -->
+<td width="260" valign="top" align="center">
+
+<h3>🧪 Projects</h3>
+<br />
+
+<div style="width:220px;">
+  <a href="./docs/pages/PROJECTS.md">
+    <img src="./docs/assets/svg/pages/tech_projects_panel.svg" width="220" alt="Projects navigation panel" />
+  </a>
+</div>
+
+</td>
+
+<!-- RIGHT: DOMAINS -->
+<td width="260" valign="top" align="center">
+
+<h3>🧠 Domains</h3>
+<br />
+
+<div style="width:220px;">
+  <a href="./docs/pages/DOMAINS.md">
+    <img src="./docs/assets/svg/pages/ai_domains.svg" width="220" alt="Engineering Domains navigation panel" />
+  </a>
+</div>
+
+</td>
+
+</tr>
+</table>
+
+<p align="center">
+  <img src="./docs/assets/svg/dividers/divider_cyber_pulse.svg" width="100%" alt="Animated neon divider" />
+</p>
+
+### 📊 Vital Statistics
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rohit-13codes&theme=radical&hide_border=true" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rohit-13codes&theme=radical" alt="GitHub profile contribution summary" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=rohit-13codes&label=PROFILE%20VIEWS&color=36BCF7&style=flat-square" alt="Profile Views" />
+</p>
+
+<p align="center">
+  <img src="./docs/assets/svg/dividers/divider_cyber_pulse.svg" width="100%" alt="Animated neon divider" />
+</p>
+
+<table width="100%" border="0" cellspacing="10" cellpadding="0">
+<tr>
+
+<!-- LEFT: COLLAB -->
+<td width="33%" valign="top">
+
+<h2>🤝 Collaboration</h2>
+
+I’m open to collaborating on:
+
+<ul>
+  <li>WebRTC &amp; peer-to-peer networking systems</li>
+  <li>Full-stack TypeScript &amp; FastAPI platforms</li>
+  <li>Predictive ML &amp; forecasting pipelines</li>
+  <li>Automated testing &amp; observability tooling</li>
+</ul>
+
+</td>
+
+<!-- MIDDLE: PANEL -->
+<td width="34%" align="center" valign="middle">
+  <a href="./docs/pages/COLLAB.md">
+    <img src="./docs/assets/svg/pages/collaboration_panel.svg" width="200px" alt="Collaboration navigation panel" />
+  </a>
+</td>
+
+<!-- RIGHT: CONTACT -->
+<td width="33%" valign="top" align="center">
+
+<h2>📫 Contact</h2>
+<br />
+
+<a href="https://github.com/rohit-13codes">
+  <img src="https://img.shields.io/badge/GitHub-rohit--13codes-36BCF7?style=for-the-badge&logo=github" alt="GitHub profile" />
+</a>
+<br /><br />
+
+<a href="mailto:kalavalarohit13@gmail.com">
+  <img src="https://img.shields.io/badge/Email-kalavalarohit13%40gmail.com-EA4335?style=for-the-badge&logo=gmail" alt="Email contact" />
+</a>
+<br /><br />
+
+<a href="https://github.com/rohit-13codes/PeerLink-">
+  <img src="https://img.shields.io/badge/Flagship-PeerLink-8b5cf6?style=for-the-badge&logo=webrtc" alt="PeerLink repository" />
+</a>
+
+<!-- Optional: uncomment and add your LinkedIn / Portfolio URL anytime:
+<br /><br />
+<a href="https://www.linkedin.com/in/YOUR_HANDLE/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn profile" />
+</a>
 -->
 
-</div>
+</td>
 
----
+</tr>
+</table>
 
-### 🚀 Featured Projects
+<p align="center">
+  <img src="./docs/assets/svg/dividers/divider_cyber_pulse.svg" width="100%" alt="Animated neon divider" />
+</p>
 
-| Repository | Focus & Highlights | Core Stack |
-| :--- | :--- | :--- |
-| **[PeerLink](https://github.com/rohit-13codes/PeerLink-)** | Decentralized browser-to-browser P2P messaging & SHA-256 chunked file transfer over WebRTC DataChannels, ECDSA peer identity binding, `coturn` TURN fallback, and FastAPI Scikit-learn duration prediction + anomaly alerts. | React, TypeScript, Node.js, `ws`, WebRTC, PostgreSQL, Prisma, Python, FastAPI |
-| **[Pharma Intelligence Platform](https://github.com/rohit-13codes/pharma-intelligence-platform)** | Pharmaceutical demand forecasting, inventory intelligence, and analytics platform. | Python, Data Analytics & Forecasting |
+<p align="center">
+  ⚡ Building decentralized P2P software and intelligent ML analytics systems
+</p>
+<p align="center">
+  Star ⭐ the repos if they helped you!
+</p>
 
----
+<p align="center">
+  <a href="./docs/pages/PROJECTS.md">Projects</a> ·
+  <a href="./docs/pages/DOMAINS.md">Domains</a> ·
+  <a href="./docs/pages/COLLAB.md">Collaboration</a> ·
+  <a href="https://github.com/rohit-13codes/PeerLink-">PeerLink</a> ·
+  <a href="https://github.com/rohit-13codes/pharma-intelligence-platform">Pharma Intelligence</a>
+</p>
 
-### 🛠️ Core Engineering & Data Stack
+<details>
+<summary>🖥️ Prefer the Terminal Neofetch View? (Click to expand)</summary>
+<br />
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
+    <img alt="Rohit Neofetch Profile Card" src="dark_mode.svg" width="95%" />
+  </picture>
+</p>
+</details>
 
-<div align="center">
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-161B22?style=flat-square&logo=express&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=flat-square&logo=webrtc&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
-
-</div>
-
----
-
-### 📊 Live GitHub Metrics
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rohit-13codes&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rohit-13codes&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
-
----
-
-<!--
-CUSTOMIZATION NOTES:
-1. Edit fields in `generate_svg.py` and run `python generate_svg.py` (or let the daily GitHub Action update `dark_mode.svg` / `light_mode.svg` automatically).
-2. Add your LinkedIn / Portfolio badge by uncommenting the link at the top.
--->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0f172a,100:1e1b4b&height=100&section=footer" alt="Profile footer wave" />
+</p>

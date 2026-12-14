@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 650" width="100%" height="100%">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="75%"><stop offset="0%" stop-color="#0b1220"/><stop offset="100%" stop-color="#020617"/></radialGradient>
+    <radialGradient id="coreGrad" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#ffffff"/><stop offset="30%" stop-color="#22d3ee"/><stop offset="65%" stop-color="#8b5cf6"/><stop offset="100%" stop-color="#020617"/>
+    </radialGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="12"/></filter>
+    <style>
+      .title{font:700 34px 'Segoe UI',Arial;fill:#f8fafc;letter-spacing:2px}
+      .subtitle{font:500 16px 'Segoe UI',Arial;fill:#94a3b8}
+      .cta{font:600 14px 'Segoe UI',Arial;fill:#22d3ee;letter-spacing:2px}
+    </style>
+  </defs>
+  <rect width="500" height="650" rx="22" fill="url(#bg)" stroke="#1e293b" stroke-width="2"/>
+  <g transform="translate(250,250)">
+    <circle r="110" fill="url(#coreGrad)" filter="url(#glow)"><animate attributeName="r" values="102;126;102" dur="4.2s" repeatCount="indefinite"/></circle>
+    <circle r="44" fill="none" stroke="#22d3ee" stroke-width="2.5" stroke-dasharray="14 8"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="12s" repeatCount="indefinite"/></circle>
+    <circle r="22" fill="#ffffff" opacity="0.92"/>
+  </g>
+  <line x1="40" y1="250" x2="155" y2="250" stroke="#1e293b" stroke-width="2"/>
+  <line x1="345" y1="250" x2="460" y2="250" stroke="#1e293b" stroke-width="2"/>
+  <text x="250" y="430" text-anchor="middle" class="title">PROJECTS</text>
+  <text x="250" y="470" text-anchor="middle" class="subtitle">peer-to-peer • forecasting • analytics</text>
+  <text x="250" y="528" text-anchor="middle" class="cta">ENTER &#8594;</text>
+</svg>

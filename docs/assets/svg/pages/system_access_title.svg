@@ -1,0 +1,10 @@
+<svg width="1200" height="90" viewBox="0 0 1200 90" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="lineG" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/><stop offset="50%" stop-color="#22d3ee" stop-opacity="0.9"/><stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <line x1="60" y1="45" x2="380" y2="45" stroke="url(#lineG)" stroke-width="2"/>
+  <line x1="820" y1="45" x2="1140" y2="45" stroke="url(#lineG)" stroke-width="2"/>
+  <text x="600" y="52" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-weight="900" font-size="22" letter-spacing="5" fill="#67e8f9">SYSTEM ACCESS &amp; FEATURED BUILDS</text>
+</svg>

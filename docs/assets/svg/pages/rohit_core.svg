@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" width="100%" height="430">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#020617"/><stop offset="100%" stop-color="#0b1220"/>
+    </linearGradient>
+    <linearGradient id="panelStroke" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#334155"/><stop offset="48%" stop-color="#22d3ee"/><stop offset="72%" stop-color="#8b5cf6"/><stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee"/><stop offset="50%" stop-color="#8b5cf6"/><stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+    <linearGradient id="lineFlow" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/><stop offset="22%" stop-color="#22d3ee" stop-opacity="0.85"/><stop offset="52%" stop-color="#8b5cf6" stop-opacity="0.9"/><stop offset="82%" stop-color="#22d3ee" stop-opacity="0.85"/><stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-120 0;120 0;-120 0" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#38bdf8" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <filter id="glowCyan" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .title{font:700 22px 'Segoe UI',Arial,sans-serif;fill:#e2e8f0;letter-spacing:1px}
+      .subtitle{font:500 12px 'Segoe UI',Arial,sans-serif;fill:#94a3b8;letter-spacing:1px}
+      .section{font:700 24px 'Segoe UI',Arial,sans-serif;fill:#f8fafc;letter-spacing:1px}
+      .sectionSub{font:500 13px 'Segoe UI',Arial,sans-serif;fill:#94a3b8}
+      .item{font:500 14.5px 'Segoe UI',Arial,sans-serif;fill:#dbeafe}
+      .bullet{fill:#22d3ee}
+      .frame{fill:rgba(2,6,23,0.72);stroke:url(#panelStroke);stroke-width:2}
+      .innerLine{stroke:url(#lineFlow);stroke-width:1.8}
+      .accent{stroke:url(#titleGrad);stroke-width:3;fill:none;stroke-linecap:round}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="1200" height="430" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1200" height="430" fill="url(#grid)"/>
+  <line x1="70" y1="52" x2="455" y2="52" class="innerLine"/>
+  <line x1="745" y1="52" x2="1130" y2="52" class="innerLine"/>
+  <g transform="translate(600,52)" filter="url(#glowCyan)">
+    <circle r="24" fill="none" stroke="#1e293b" stroke-width="2"/>
+    <circle r="17" fill="none" stroke="#22d3ee" stroke-width="3" stroke-dasharray="22 10"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="14s" repeatCount="indefinite"/></circle>
+    <circle r="8" fill="#22d3ee"><animate attributeName="r" values="7;9.5;7" dur="3s" repeatCount="indefinite"/></circle>
+  </g>
+  <text x="600" y="103" text-anchor="middle" class="title">SYSTEM CORE</text>
+  <text x="600" y="126" text-anchor="middle" class="subtitle">engineering stack • ML &amp; networking focus • principles</text>
+  <rect x="60" y="160" width="340" height="220" rx="18" class="frame"/>
+  <rect x="430" y="160" width="340" height="220" rx="18" class="frame"/>
+  <rect x="800" y="160" width="340" height="220" rx="18" class="frame"/>
+  <path d="M85 178 H180" class="accent" stroke-dasharray="95 24"><animate attributeName="stroke-dashoffset" from="0" to="-119" dur="7s" repeatCount="indefinite"/></path>
+  <path d="M455 178 H550" class="accent" stroke-dasharray="95 24"><animate attributeName="stroke-dashoffset" from="0" to="-119" dur="7.5s" repeatCount="indefinite"/></path>
+  <path d="M825 178 H920" class="accent" stroke-dasharray="95 24"><animate attributeName="stroke-dashoffset" from="0" to="-119" dur="8s" repeatCount="indefinite"/></path>
+
+  <text x="90" y="210" class="section">BUILD SYSTEMS</text>
+  <text x="90" y="233" class="sectionSub">P2P • Full-Stack • ML Services</text>
+  <circle cx="98" cy="267" r="3.5" class="bullet"/><text x="114" y="272" class="item">WebRTC DataChannel engines</text>
+  <circle cx="98" cy="297" r="3.5" class="bullet"/><text x="114" y="302" class="item">Strict TypeScript monorepos</text>
+  <circle cx="98" cy="327" r="3.5" class="bullet"/><text x="114" y="332" class="item">FastAPI + Scikit-learn services</text>
+  <circle cx="98" cy="357" r="3.5" class="bullet"/><text x="114" y="362" class="item">PostgreSQL + Prisma data models</text>
+
+  <text x="460" y="210" class="section">DOMAINS</text>
+  <text x="460" y="233" class="sectionSub">Networking • Data Science • QA</text>
+  <circle cx="468" cy="267" r="3.5" class="bullet"/><text x="484" y="272" class="item">NAT traversal &amp; STUN/TURN relay</text>
+  <circle cx="468" cy="297" r="3.5" class="bullet"/><text x="484" y="302" class="item">Forecasting &amp; transfer analytics</text>
+  <circle cx="468" cy="327" r="3.5" class="bullet"/><text x="484" y="332" class="item">Anomaly detection &amp; EDA</text>
+  <circle cx="468" cy="357" r="3.5" class="bullet"/><text x="484" y="362" class="item">Multi-browser Playwright E2E</text>
+
+  <text x="830" y="210" class="section">DOCTRINE</text>
+  <text x="830" y="233" class="sectionSub">Engineering Standards</text>
+  <circle cx="838" cy="267" r="3.5" class="bullet"/><text x="854" y="272" class="item">Control plane &#8800; data plane</text>
+  <circle cx="838" cy="307" r="3.5" class="bullet"/><text x="854" y="312" class="item">Leakage-free ML baselines first</text>
+  <circle cx="838" cy="347" r="3.5" class="bullet"/><text x="854" y="352" class="item">Verify bytes &amp; identities (ECDSA)</text>
+</svg>
